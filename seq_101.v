@@ -12,11 +12,12 @@
   Date:
   31 Mar 2026
 -------------------------------------------*/
-module seq_101(out,state,in,clk,rst_n);
+module seq_101(out,state,clkLed,in,clkIn,rst_n);
 // ports
 input               in;
-input		   clk;
+input		   clkIn;
 input 		 rst_n;
+output clkLed;
 output reg 	   out;
 output reg [1:0] state;
 
@@ -27,6 +28,12 @@ parameter [1:0] S2=2'b10;
 parameter [1:0] S3=2'b11;
 reg [1:0] nxt;
 reg [1:0] pre;
+
+clk_div div(
+	.clkOut(clk),
+	.clkOut2(clkLed),
+	.clkIn(clkIn)
+);
 
 // input block 
 always @(in,pre)begin 
