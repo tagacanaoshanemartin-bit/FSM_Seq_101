@@ -1,86 +1,13 @@
-# Compile of seq_101.v was successful.
-# Compile of testbench.v was successful.
-# 2 compiles, 0 failed with no errors.
-# Compile of seq_101.v was successful.
-# Compile of testbench.v was successful.
-# 2 compiles, 0 failed with no errors.
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 20:12:06 on Mar 30,2026
-# Loading work.testbench
-# Loading work.seq_101
-add wave -position insertpoint sim:/testbench/*
-run
-add wave -position insertpoint sim:/testbench/*
-add wave -position insertpoint sim:/testbench/*
-quit -sim
-# End time: 20:14:45 on Mar 30,2026, Elapsed time: 0:02:39
-# Errors: 0, Warnings: 7
-# can't read "Startup(-L)": no such element in array
-# Load canceled
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 20:15:23 on Mar 30,2026
-# Loading work.testbench
-# Loading work.seq_101
-add wave -position insertpoint sim:/testbench/*
-run
-add wave -position end  sim:/testbench/dut/pre
-run
-restart
-run
-# GetModuleFileName: The specified module could not be found.
-# 
-# 
-quit -sim
-# End time: 20:20:05 on Mar 30,2026, Elapsed time: 0:04:42
-# Errors: 0, Warnings: 1
-# Compile of seq_101.v was successful.
-# Compile of testbench.v failed with 1 errors.
-# 2 compiles, 1 failed with 1 error.
-# Compile of seq_101.v was successful.
-# Compile of testbench.v was successful.
-# 2 compiles, 0 failed with no errors.
-# Compile of seq_101.v was successful.
-# Compile of testbench.v was successful.
-# 2 compiles, 0 failed with no errors.
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 20:30:33 on Mar 30,2026
-# Loading work.testbench
-# Loading work.seq_101
-add wave -position insertpoint sim:/testbench/*
-run
-restart
-# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
-run
-# GetModuleFileName: The specified module could not be found.
-# 
-# 
-add wave -position end  sim:/testbench/dut/pre
-run
-quit -sim
-# End time: 20:33:39 on Mar 30,2026, Elapsed time: 0:03:06
-# Errors: 0, Warnings: 1
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 20:33:44 on Mar 30,2026
-# Loading work.testbench
-# Loading work.seq_101
-add wave -position insertpoint sim:/testbench/*
-run
-quit -sim
-# End time: 20:34:43 on Mar 30,2026, Elapsed time: 0:00:59
-# Errors: 0, Warnings: 1
-# Compile of seq_101.v was successful.
-# Compile of testbench.v was successful.
-# 2 compiles, 0 failed with no errors.
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 20:34:54 on Mar 30,2026
-# Loading work.testbench
-# Loading work.seq_101
-add wave -position insertpoint sim:/testbench/*
-run
-# End time: 20:35:11 on Mar 30,2026, Elapsed time: 0:00:17
-# Errors: 0, Warnings: 2
+# Compile of clk_div.v was successful.
+#  Trace back: bad window path name ".srcobjdlg"
+#     while executing
+# "tk_dialog .srcobjdlg "Warning!" "$msg" "" 1 Overwrite Reload Ignore"
+#     (object "::.main_pane.source.interior.cs.body.srcobj" method "::vsimwidgets::Srcobj::CheckModification" body line 18)
+#     invoked from within
+# "::.main_pane.source.interior.cs.body.srcobj CheckModification"
+#     (in namespace inscope "::vsimwidgets::Srcobj" script line 1)
+#     invoked from within
+# "namespace inscope ::vsimwidgets::Srcobj {::.main_pane.source.interior.cs.body.srcobj CheckModification}"
+#     (command bound to event)
+#    <2:C:/intelFPGA/20.1/modelsim_ase/win32aloem/tk8.6/bgerror.tcl:106: ::tkerror {bad window path name ".srcobjdlg"}
+#    <1:eval:1: ::tk::dialog::error::bgerror {bad window path name ".srcobjdlg"}

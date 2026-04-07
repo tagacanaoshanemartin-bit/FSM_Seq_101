@@ -9,49 +9,72 @@ z2
 !i10f 100
 cModel Technology
 dC:/intelFPGA/20.1
+vclk_div
+!s110 1775525758
+!i10b 1
+!s100 o=a[A6>YZIYTOjWhV;2ei0
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ii=TdVO>S>3k<03P80cK:Y3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101
+w1775525597
+8C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v
+FC:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v
+!i122 11
+L0 15 23
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1775525758.000000
+!s107 C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
 vseq_101
-Z0 !s110 1774928086
+Z6 !s110 1774928086
 !i10b 1
 !s100 k:F7cA8BNL0<e0@53diTG2
-Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+R0
 I?DoJY9Ci>GU2DieD<_];=1
-Z2 VDg1SIo80bB@j0V0VzS_@n1
-Z3 dC:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101
+R1
+R2
 w1774928074
 8C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v
 FC:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v
 !i122 9
 L0 15 68
-Z4 OV;L;2020.1;71
+R3
 r1
 !s85 0
 31
-Z5 !s108 1774928086.000000
+Z7 !s108 1774928086.000000
 !s107 C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v|
 !i113 1
-Z6 o-work work
-Z7 tCvgOpt 0
+R4
+R5
 vtestbench
-R0
+R6
 !i10b 1
 !s100 [KYI4?nQB::DeNz]<1UF43
-R1
+R0
 I97LB88]dX2F_ceV=1dT6g1
+R1
 R2
-R3
 w1774927775
 8C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v
 FC:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v
 !i122 10
 L0 2 33
-R4
+R3
 r1
 !s85 0
 31
-R5
+R7
 !s107 C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v|
 !i113 1
-R6
-R7
+R4
+R5

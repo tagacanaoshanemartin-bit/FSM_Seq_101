@@ -1,0 +1,77 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'clk_in'
+Slack : -4.377
+TNS   : -69.199
+
+Type  : Slow 1200mV 85C Model Setup 'clk_div:clk_div_inst|clk_led'
+Slack : -0.070
+TNS   : -0.189
+
+Type  : Slow 1200mV 85C Model Hold 'clk_div:clk_div_inst|clk_led'
+Slack : 0.445
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'clk_in'
+Slack : 0.653
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -45.405
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'clk_div:clk_div_inst|clk_led'
+Slack : -1.285
+TNS   : -5.140
+
+Type  : Slow 1200mV 0C Model Setup 'clk_in'
+Slack : -3.975
+TNS   : -58.792
+
+Type  : Slow 1200mV 0C Model Setup 'clk_div:clk_div_inst|clk_led'
+Slack : 0.037
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk_div:clk_div_inst|clk_led'
+Slack : 0.408
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'clk_in'
+Slack : 0.597
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -45.405
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'clk_div:clk_div_inst|clk_led'
+Slack : -1.285
+TNS   : -5.140
+
+Type  : Fast 1200mV 0C Model Setup 'clk_in'
+Slack : -1.716
+TNS   : -18.374
+
+Type  : Fast 1200mV 0C Model Setup 'clk_div:clk_div_inst|clk_led'
+Slack : 0.477
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'clk_div:clk_div_inst|clk_led'
+Slack : 0.196
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'clk_in'
+Slack : 0.297
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_in'
+Slack : -3.000
+TNS   : -38.039
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'clk_div:clk_div_inst|clk_led'
+Slack : -1.000
+TNS   : -4.000
+
+------------------------------------------------------------
